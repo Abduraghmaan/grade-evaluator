@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    color: #333;
+    padding: 20px;
+    justify-content: center;
+    display: grid;
+    align-items: center;
+  }
+
+  #scores {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+  }
+
+  #gradeSummary p {
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px 0;
+    width: fit-content;
+  }
+
+  #gradeSummary p:nth-child(1) { background-color: #d4edda; color: #155724; } 
+  #gradeSummary p:nth-child(2) { background-color: #d1ecf1; color: #0c5460; }
+  #gradeSummary p:nth-child(3) { background-color: #fff3cd; color: #856404; } 
+  #gradeSummary p:nth-child(4) { background-color: #ffeeba; color: #856404; } 
+  #gradeSummary p:nth-child(5) { background-color: #fae8b3; color: #573c02; } 
+  #gradeSummary p:nth-child(6) { background-color: #f8d7da; color: #721c24; } 
